@@ -1,29 +1,29 @@
 <div class="table-wrapper">
-    <table>
-      <thead>
-        <tr>
-          <th>N°</th>
-          <th>Prénom</th>
-          <th>Nom</th>
-          <th>E-mail</th>
-          <th>Pays</th>
+  <table>
+    <thead>
+      <tr>
+        <th>N°</th>
+        <th>Prénom</th>
+        <th>Nom</th>
+        <th>E-mail</th>
+        <th>Pays</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (user of users; track user.id) {
+        <tr [class.selected]="user.id === selectedId" (click)="select(user)">
+          <td>{{ user.id }}</td>
+          <td>{{ user.firstname }}</td>
+          <td>{{ user.lastname }}</td>
+          <td>{{ user.email }}</td>
+          <td>{{ user.address.country }}</td>
         </tr>
-      </thead>
-      <tbody>
-        @for (user of users; track user.id) {
-          <tr [class.selected]="user.id === selectedId" (click)="select(user)">
-            <td>{{ user.id }}</td>
-            <td>{{ user.firstname }}</td>
-            <td>{{ user.lastname }}</td>
-            <td>{{ user.email }}</td>
-            <td>{{ user.address.country }}</td>
-          </tr>
-        } @empty {
-          <tr>
-            <td colspan="5">Aucun utilisateur trouvé.</td>
-          </tr>
-        }
-      </tbody>
-    </table>
-  </div>
-  <p class="count">{{ users.length }} utilisateurs</p>
+      } @empty {
+        <tr>
+          <td colspan="5">Aucun utilisateur trouvé.</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>
+<p class="count">{{ users.length }} utilisateurs</p>

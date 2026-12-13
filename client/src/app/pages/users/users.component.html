@@ -12,9 +12,11 @@
     (userSelected)="onUserSelected($event)"
   ></app-user-list>
 
-    @if (selectedUser) {
+  @if (selectedUser) {
     <app-user-detail [user]="selectedUser"></app-user-detail>
   } @else {
-    <p class="hint">Cliquez sur une ligne pour afficher la fiche de l'utilisateur.</p>
+    <p class="hint">
+      Cliquez sur une ligne pour afficher la fiche de l'utilisateur.
+    </p>
   }
 }

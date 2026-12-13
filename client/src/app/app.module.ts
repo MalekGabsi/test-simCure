@@ -11,7 +11,14 @@ import { UserListComponent } from './components/user-list/user-list.component';
 import { UserDetailComponent } from './components/user-detail/user-detail.component';
 
 @NgModule({
-  declarations: [AppComponent, NavbarComponent, HomeComponent, UsersComponent, UserListComponent, UserDetailComponent],
+  declarations: [
+    AppComponent,
+    NavbarComponent,
+    HomeComponent,
+    UsersComponent,
+    UserListComponent,
+    UserDetailComponent,
+  ],
   imports: [BrowserModule, AppRoutingModule],
   providers: [provideHttpClient()],
   bootstrap: [AppComponent],

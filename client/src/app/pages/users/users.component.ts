@@ -30,7 +30,8 @@ export class UsersComponent implements OnInit {
         this.loading = false;
       },
       error: () => {
-        this.error = 'Impossible de charger les utilisateurs. Le serveur est-il bien lancé ?';
+        this.error =
+          'Impossible de charger les utilisateurs. Le serveur est-il bien lancé ?';
         this.loading = false;
       },
     });
@@ -38,7 +39,5 @@ export class UsersComponent implements OnInit {
 
   onUserSelected(user: User): void {
     this.selectedUser = user;
-    
   }
-  
 }

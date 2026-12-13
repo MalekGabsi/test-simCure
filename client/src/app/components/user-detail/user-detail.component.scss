@@ -1,40 +1,40 @@
 .detail {
-    margin-top: 24px;
-    padding: 24px;
-    background: #fff;
-    border: 1px solid #e3e7ee;
-    border-radius: 10px;
-  }
-  
-  h2 {
-    margin: 0 0 6px;
-  }
-  
-  .badge {
-    padding: 2px 10px;
-    border-radius: 999px;
-    background: #e3edf9;
-    color: #1f5fa8;
-    font-size: 0.8rem;
-  }
-  
-  dl {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 16px 24px;
-    margin: 20px 0 0;
-  }
-  
-  .full {
-    grid-column: 1 / -1;
-  }
-  
-  dt {
-    font-size: 0.75rem;
-    text-transform: uppercase;
-    color: #667085;
-  }
-  
-  dd {
-    margin: 4px 0 0;
-  }
+  margin-top: 24px;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #e3e7ee;
+  border-radius: 10px;
+}
+
+h2 {
+  margin: 0 0 6px;
+}
+
+.badge {
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #e3edf9;
+  color: #1f5fa8;
+  font-size: 0.8rem;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px 24px;
+  margin: 20px 0 0;
+}
+
+.full {
+  grid-column: 1 / -1;
+}
+
+dt {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #667085;
+}
+
+dd {
+  margin: 4px 0 0;
+}
