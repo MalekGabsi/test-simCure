@@ -14,7 +14,7 @@ If you choose to send an archive, remember to delete the `node_modules` before c
 Finally, set the times it takes you to finish this test below &#8595;.
 
 Estimated time: ~1h\
-Time to complete: _<insert_yours_here>_
+Time to complete: 50 minutes
 
 > A minimum of UI/UX design effort will be appreciated, but don't spend too much time on it.
 > You're allowed to use external libraries like [Angular Material](https://v16.material.angular.io/) if you're familiar with them.
@@ -72,3 +72,27 @@ You'll improve each of these projects according to the requirements listed below
 ## Report an issue?
 
 Please feel free to contact us if you encounter any configuration issue during your test.
+
+
+## Démarche
+
+### Lancer le projet
+
+```bash
+npm i                     # à la racine
+cd server && npm start    # API sur http://localhost:3000
+cd client && npm start    # application sur http://localhost:4200
+```
+
+### Serveur
+- Route `GET /api/users` placée dans un routeur dédié (`server/src/routes/users.routes.js`).
+- Réponse 404 en JSON pour les routes inconnues.
+
+### Client
+- `UserService` regroupe les appels à l'API.
+- La page Utilisateurs charge les données et garde l'utilisateur sélectionné ;
+  la liste (`user-list`) et la fiche (`user-detail`) sont deux composants séparés,
+  reliés par `@Input` / `@Output`.
+- Interface en français, avec messages de chargement et d'erreur.
+
+Réalisé avec l'aide d'un assistant IA ; code intégré, testé et compris par moi-même.
