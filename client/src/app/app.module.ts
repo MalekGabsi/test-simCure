@@ -8,9 +8,10 @@ import { NavbarComponent } from './components/navbar/navbar.component';
 import { HomeComponent } from './pages/home/home.component';
 import { UsersComponent } from './pages/users/users.component';
 import { UserListComponent } from './components/user-list/user-list.component';
+import { UserDetailComponent } from './components/user-detail/user-detail.component';
 
 @NgModule({
-  declarations: [AppComponent, NavbarComponent, HomeComponent, UsersComponent, UserListComponent],
+  declarations: [AppComponent, NavbarComponent, HomeComponent, UsersComponent, UserListComponent, UserDetailComponent],
   imports: [BrowserModule, AppRoutingModule],
   providers: [provideHttpClient()],
   bootstrap: [AppComponent],

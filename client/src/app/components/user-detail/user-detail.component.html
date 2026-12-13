@@ -1,0 +1,27 @@
+<section class="detail">
+    <h2>{{ user.firstname }} {{ user.lastname }}</h2>
+    <span class="badge">{{ genderLabel }}</span>
+  
+    <dl>
+      <div>
+        <dt>Identifiant</dt>
+        <dd>{{ user.id }}</dd>
+      </div>
+      <div>
+        <dt>E-mail</dt>
+        <dd><a [href]="'mailto:' + user.email">{{ user.email }}</a></dd>
+      </div>
+      <div>
+        <dt>Téléphone fixe</dt>
+        <dd>{{ user.phone }}</dd>
+      </div>
+      <div>
+        <dt>Téléphone portable</dt>
+        <dd>{{ user.cell }}</dd>
+      </div>
+      <div class="full">
+        <dt>Adresse</dt>
+        <dd>{{ user.address.street }}, {{ user.address.city }}, {{ user.address.country }}</dd>
+      </div>
+    </dl>
+  </section>

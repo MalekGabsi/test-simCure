@@ -38,5 +38,7 @@ export class UsersComponent implements OnInit {
 
   onUserSelected(user: User): void {
     this.selectedUser = user;
+    
   }
+  
 }
