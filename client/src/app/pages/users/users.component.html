@@ -1,0 +1,18 @@
+<h1>Utilisateurs</h1>
+
+@if (loading) {
+  <p>Chargement des utilisateurs…</p>
+} @else if (error) {
+  <p class="error">{{ error }}</p>
+  <button type="button" (click)="loadUsers()">Réessayer</button>
+} @else {
+  <app-user-list
+    [users]="users"
+    [selectedId]="selectedUser?.id ?? null"
+    (userSelected)="onUserSelected($event)"
+  ></app-user-list>
+
+  @if (selectedUser) {
+    <p>Sélectionné : {{ selectedUser.firstname }} {{ selectedUser.lastname }}</p>
+  }
+}
